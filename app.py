@@ -925,7 +925,6 @@ def logout():
     flash("You have been logged out.")
     return redirect(url_for("landing"))
 
-
+init_db()
 if __name__ == "__main__":
-    init_db()
     app.run(debug=True)
